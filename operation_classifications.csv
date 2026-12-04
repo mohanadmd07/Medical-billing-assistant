@@ -1,0 +1,11 @@
+id,operationNameAr,operationNameEn,classificationGroup,specialty
+op-1,استئصال المرارة بالمنظار,Laparoscopic Cholecystectomy,Major,General Surgery
+op-2,استئصال الزائدة الدودية بالمنظار,Laparoscopic Appendectomy,Major,General Surgery
+op-3,إصلاح فتق إربي بالشبكة,Inguinal Hernia Mesh Repair,Intermediate,General Surgery
+op-4,ولادة قيصرية متكررة,Caesarean Section (Repeat),Major,Specialized Surgery
+op-5,استئصال اللوزتين واللحمية,Tonsillectomy with Adenoidectomy,Minor,Specialized Surgery
+op-6,إزالة المياه البيضاء وزرع عدسة,Cataract Surgery with IOL,Intermediate,Specialized Surgery
+op-7,استبدال كامل لمفصل الركبة,Total Knee Arthroplasty,Advanced,Specialized Surgery
+op-8,مجازة الشريان التاجي (القلب المفتوح),Coronary Artery Bypass Graft (CABG),Advanced,Specialized Surgery
+op-9,استئصال ورم ليفي من الرحم,Uterine Myomectomy,Major,Specialized Surgery
+op-10,خياطة جرح متهتك بالجلد,Suture of Lacerated Wound,Minor,General Surgery

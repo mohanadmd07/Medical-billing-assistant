@@ -1,0 +1,13 @@
+priceListName,roomGradeAr,roomGradeEn,dailyRate
+PriceList Insured 2025,جناح رئيسي,Suite,4000
+PriceList Insured 2025,درجة أولى ممتاز,First Class Premium,2500
+PriceList Insured 2025,درجة أولى,First Class,1800
+PriceList Insured 2025,درجة ثانية,Second Class,1100
+PriceList Cash 2025,جناح رئيسي,Suite,5000
+PriceList Cash 2025,درجة أولى ممتاز,First Class Premium,3200
+PriceList Cash 2025,درجة أولى,First Class,2200
+PriceList Cash 2025,درجة ثانية,Second Class,1300
+PriceList VIP 2026,جناح رئيسي,Suite,6000
+PriceList VIP 2026,درجة أولى ممتاز,First Class Premium,4000
+PriceList VIP 2026,درجة أولى,First Class,2800
+PriceList VIP 2026,درجة ثانية,Second Class,1800

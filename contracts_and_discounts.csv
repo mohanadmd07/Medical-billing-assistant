@@ -1,0 +1,8 @@
+id,contractorNameAr,contractorNameEn,priceListYear,discountPercentage
+cd-1,شركة بوبا للتأمين,Bupa Insurance Company,PriceList Insured 2025,15
+cd-2,شركة أكســا للتأمين,AXA Insurance Company,PriceList Insured 2025,10
+cd-3,مؤسسة جلوب ميد الطبية,GlobeMed Healthcare Services,PriceList Insured 2025,12
+cd-4,شركة متلايف للتأمين,MetLife Insurance Group,PriceList Insured 2025,8
+cd-5,أهلي للخدمات الطبية,Al Ahly Medical Service,PriceList Insured 2025,5
+cd-6,الدفع النقدي / الخصم الخاص,Cash Patient / Special Cash,PriceList Cash 2025,20
+cd-7,فئة كبار الشخصيات / Vip,VIP Privilege Care,PriceList VIP 2026,25

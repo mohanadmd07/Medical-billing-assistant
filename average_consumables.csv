@@ -1,0 +1,11 @@
+id,operationNameAr,operationNameEn,averageCost
+ac-1,استئصال المرارة بالمنظار,Laparoscopic Cholecystectomy,4500
+ac-2,استئصال الزائدة الدودية بالمنظار,Laparoscopic Appendectomy,3800
+ac-3,إصلاح فتق إربي بالشبكة,Inguinal Hernia Mesh Repair,2900
+ac-4,ولادة قيصرية متكررة,Caesarean Section (Repeat),5500
+ac-5,استئصال اللوزتين واللحمية,Tonsillectomy with Adenoidectomy,1800
+ac-6,إزالة المياه البيضاء وزرع عدسة,Cataract Surgery with IOL,7200
+ac-7,استبدال كامل لمفصل الركبة,Total Knee Arthroplasty,19500
+ac-8,مجازة الشريان التاجي (القلب المفتوح),Coronary Artery Bypass Graft (CABG),32000
+ac-9,استئصال ورم ليفي من الرحم,Uterine Myomectomy,6500
+ac-10,خياطة جرح متهتك بالجلد,Suture of Lacerated Wound,450

@@ -1,0 +1,6 @@
+{
+  "name": "Elite OR Pricing Cycle",
+  "description": "An intelligent medical billing and operation pricing assistant that calculates estimated surgical costs by cross-referencing operation classifications, contractor discounts, financials, and consumables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
